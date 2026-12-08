@@ -53,7 +53,7 @@ With a hub mod installed, Team Cards has a **Settings** page in the hub's menu. 
 
 The card's size follows the settings: small when the armour bar and the whole bottom row are off (name and health bar only), larger when the armour bar is on.
 
-The settings page has been used in [Unified UI](https://mod.io/g/drg/m/unified-ui). [Mod Hub](https://mod.io/g/drg/m/mod-hub) and [Elytras Mod Manager](https://mod.io/g/drg/m/elytras-mod-manager).
+The settings page has been used in [Unified UI](https://mod.io/g/drg/m/unified-ui), [Mod Hub](https://mod.io/g/drg/m/mod-hub) and [Elytras Mod Manager](https://mod.io/g/drg/m/elytras-mod-manager).
 
 Without a hub mod the cards still work, with the defaults or with what you saved earlier. The settings are stored in `FSD/Saved/SaveGames/TeamCards.sav` in the game's folder; delete that file to get the defaults back.
 
